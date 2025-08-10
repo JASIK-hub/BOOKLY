@@ -1,0 +1,17 @@
+@import "tailwindcss";
+.home{
+  background:rgb(224, 214, 214);
+  margin:0;
+  padding-inline:clamp(20%,40%,200px) ;
+}
+.home:after{
+  content:'';
+  width:100%;
+  background-color:rgb(59, 50, 50);
+  height:45px;
+  position: absolute;
+  top:0;
+  left:0;
+  z-index: -1;
+}
+
